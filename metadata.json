@@ -1,0 +1,8 @@
+{
+  "name": "Remix JastipGo - Platform Jasa Titip Modern",
+  "description": "Aplikasi web manajemen jual beli Jasa Titip (Jastip) dengan fitur CRUD lengkap, Export Excel, autentikasi JWT, proteksi keamanan SQL injection, dan pilihan template UI/UX minimalis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
